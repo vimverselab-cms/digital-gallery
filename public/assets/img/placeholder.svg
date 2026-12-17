@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1150" viewBox="0 0 900 1150" role="img" aria-label="Preview placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d0a1a"/>
+      <stop offset="0.55" stop-color="#181031"/>
+      <stop offset="1" stop-color="#0a2230"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.75" cy="0.18" r="0.65">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="1150" fill="url(#bg)"/>
+  <rect width="900" height="1150" fill="url(#glow)"/>
+
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.12">
+    <circle cx="450" cy="470" r="170"/>
+    <circle cx="450" cy="470" r="240" stroke-opacity="0.07"/>
+    <path d="M170 730 L450 570 L730 730"/>
+    <path d="M170 810 L450 650 L730 810" stroke-opacity="0.06"/>
+  </g>
+
+  <rect x="404" y="424" width="92" height="92" rx="26" fill="url(#mark)" opacity="0.95"/>
+  <path d="M450 450 L468 486 L450 502 L432 486 Z" fill="#07070d" opacity="0.85"/>
+
+  <text x="450" y="590" text-anchor="middle" fill="#ffffff" fill-opacity="0.82"
+        font-family="Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="8">
+    PREVIEW
+  </text>
+  <text x="450" y="632" text-anchor="middle" fill="#ffffff" fill-opacity="0.4"
+        font-family="monospace" font-size="17" letter-spacing="4">
+    IMAGE UNAVAILABLE
+  </text>
+
+  <text x="64" y="1060" fill="#ffffff" fill-opacity="0.55" font-family="monospace"
+        font-size="20" letter-spacing="6">DIGITAL GALLERY</text>
+  <text x="64" y="1100" fill="#ffffff" fill-opacity="0.85" font-family="Arial, sans-serif"
+        font-size="26" font-weight="700">Watermarked preview</text>
+</svg>

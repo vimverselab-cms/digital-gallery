@@ -1,0 +1,26 @@
+{
+  "title": "LUMEN STUDIO — Premium Images, 3D Designs & PSD",
+  "description": "Premium stock images, 3D designs, 3D mockups and PSD templates. Watermarked previews, instant WhatsApp ordering, manual delivery after payment confirmation.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": null,
+  "imageAlt": null,
+  "og": {
+    "title": "LUMEN STUDIO — Premium Digital Gallery",
+    "description": "Images, 3D designs, 3D mockups and PSD templates. Order on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/placeholder.svg\">",
+    "<meta name=\"theme-color\" content=\"#05050b\">"
+  ]
+}

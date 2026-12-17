@@ -1,0 +1,26 @@
+{
+  "title": "Checkout — LUMEN STUDIO",
+  "description": "Review your digital order, add your contact details and send the order on WhatsApp. Payment is confirmed manually.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": null,
+  "imageAlt": null,
+  "og": {
+    "title": null,
+    "description": null,
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/placeholder.svg\">",
+    "<meta name=\"theme-color\" content=\"#05050b\">"
+  ]
+}

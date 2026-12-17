@@ -1,0 +1,10 @@
+{
+  "siteName": "LUMEN STUDIO",
+  "titleTemplate": "%s · LUMEN STUDIO",
+  "defaultImage": "/og-default.png",
+  "defaultImageAlt": "LUMEN STUDIO",
+  "locale": "en_US",
+  "twitterSite": null,
+  "head": [],
+  "schema": null
+}

@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "primary": "#4f46e5",
+    "primaryContrast": "#ffffff",
+    "background": "#05050b",
+    "surface": "rgba(255, 255, 255, 0.04)",
+    "surfaceAlt": "#eceef6",
+    "text": "#f4f4fb",
+    "muted": "#a5a5bd",
+    "border": "rgba(255, 255, 255, 0.09)"
+  },
+  "fonts": {
+    "heading": "'Space Grotesk', sans-serif",
+    "body": "'Inter', sans-serif"
+  },
+  "radius": "0.625rem",
+  "containerWidth": "72rem"
+}
